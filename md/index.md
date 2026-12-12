@@ -1,9 +1,20 @@
 # QA Masterclass
 
-Practical software testing and quality engineering education for beginners and experienced QA professionals.
+**Build the skills to become a better QA engineer.**
 
-## Explore the app
+Learn practical techniques for real projects, from software testing fundamentals to automation and AI-assisted quality engineering.
 
-Study QA fundamentals, Playwright, API testing, automation, career paths and AI-assisted quality engineering. Practice quizzes and track learning progress on your device. Availability of premium content depends on your package.
+## Learning paths
 
-Android package: store.qamaster
+- QA fundamentals: requirements analysis, test design and defect reporting.
+- Test automation: Playwright and TypeScript.
+- API testing: service behavior and responses.
+- AI and quality engineering: AI-assisted testing and output validation.
+- Career development: interview preparation and career paths.
+- Practice and progress: quizzes and learning progress.
+
+[View on Google Play](https://play.google.com/store/apps/details?id=store.qamaster)
+
+Android package: `store.qamaster`.
+
+[Privacy policy](privacy.md) · [Support](support.md) · [FAQ](faq.md)

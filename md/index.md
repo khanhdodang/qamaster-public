@@ -25,6 +25,6 @@ Android package: `store.qamaster`.
 Roadmap only; check the app for released content and eligible offers.
 
 - Academies: Software Testing, Playwright, API & Database, Mobile/Appium, Performance, AI Quality Engineering, Programming for QA, Agile/Scrum/Kanban, Quality Engineering & Architecture, Security & Accessibility.
-- Free: introductory learning, sample practice and basic progress. Premium: full available curricula, advanced projects, interview preparation, templates and career tools. Planned monthly/yearly options and eligible seven-day trials; actual prices and terms appear in Google Play.
+- Free: introductory learning, sample practice and basic progress. Premium: full available curricula, advanced projects, interview preparation, templates and career tools. Monthly/yearly options may be offered by the relevant store (Google Play or the App Store, when available); actual prices and terms appear before purchase, and no trial or discount is guaranteed.
 - Learning recognition: planned module badges, completion certificates and assessment-based achievements, offline PDF export and sharing without extra charge for earned awards, retained after cancellation. Locally issued, not accredited or independently verified.
 - Core learning and recognition are designed for standalone mobile use; purchases and optional external sharing may require connectivity.

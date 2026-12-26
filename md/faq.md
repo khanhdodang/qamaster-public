@@ -8,6 +8,10 @@ Students, manual testers, automation engineers and QA professionals.
 
 Bundled learning materials and local progress can be used offline without a QA Masterclass account. Store purchases, entitlement verification, restoration and external services require internet access. Premium access is subject to periodic verification and applicable expiry.
 
+## Does the app contain ads?
+
+Where advertising is enabled, free learners may see labelled dashboard ads and occasional ads after completed practice. Eligible Premium, trial and legacy owners remain ad-free. Rewarded ads are optional and provide a separate bonus practice session; normal free lessons and practice remain available offline. When applicable, manage advertising privacy choices in Account → Advertising and Privacy.
+
 ## How do I manage purchases?
 
 On Android use Google Play's Payments & subscriptions menu or [Google Play subscriptions](https://play.google.com/store/account/subscriptions). On iOS use Settings → your name → Subscriptions or [Apple subscription management](https://apps.apple.com/account/subscriptions). Prices, durations, availability and renewal terms are displayed in the relevant store before purchase.

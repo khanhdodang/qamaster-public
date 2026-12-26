@@ -1,6 +1,6 @@
 # QA Masterclass Terms of Service
 
-Effective date: 22 December 2026.
+Effective date: 26 December 2026.
 
 These terms describe use of QA Masterclass's educational services on Android and iOS and related purchases. Platform-specific products and functionality depend on the app version, your store, region and eligibility.
 
@@ -13,6 +13,12 @@ Core learning is designed for offline use without a QA Masterclass account. Keep
 ## Free and Premium access
 
 Free content is available as described in the app. Where offered, Premium unlocks the available paid learning content while you have an eligible subscription. Monthly and yearly subscription options provide the same Premium access tier. The app displays actual localized prices, billing periods and applicable offers from the relevant store; offers may differ by country or account. No trial, discount or lifetime access is promised unless the applicable eligible offer expressly provides it.
+
+## Advertising and bonus practice
+
+Where advertising is enabled, free access may include clearly labelled ads in Home and Learn and occasional frequency-capped full-screen ads when leaving a completed ordinary practice session. Eligible Premium, trial and legacy access remains ad-free. Ads do not change the ordinary free learning catalogue or require payment to continue free practice.
+
+You may choose to watch a rewarded ad to earn a separate bonus practice session. A reward is confirmed only after the ad provider reports that it was earned and the app saves it; cancelled or unavailable ads do not grant a credit. Bonus sessions have no cash value, do not unlock Premium and cannot be transferred to another device. Standard free learning remains accessible if an ad is unavailable. See the [Privacy Policy](privacy.md) for advertising privacy choices.
 
 ## Payments and automatic renewal
 

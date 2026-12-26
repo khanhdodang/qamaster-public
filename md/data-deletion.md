@@ -10,6 +10,8 @@ On Android, use Settings → Apps → QA Masterclass → Storage → Clear data 
 
 If you enabled optional usage statistics, turn the setting off in Preferences or use Delete Statistics to clear the local event history. Change notification permissions in device settings if desired.
 
+Where advertising is enabled, clearing local app data or deleting the app also removes ordinary device-local bonus credits, bonus progress and ad frequency records; external provider records and system-managed copies may persist. Where available, use Account → Advertising and Privacy → Ad Privacy Options to manage consent. For information processed independently by Google Mobile Ads, see [Google's Privacy Policy](https://policies.google.com/privacy) and its privacy controls; deleting QA Masterclass data does not itself delete records held by Google.
+
 Delete exported backups, PDFs, copied files and any cloud copies separately, including those stored with file providers or shared to other apps. Review iCloud or other system backup settings if you wish to remove system-managed copies. Do not delete a backup that you still need to restore learning progress.
 
 ## Request deletion of information we hold

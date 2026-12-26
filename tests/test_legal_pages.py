@@ -83,6 +83,20 @@ class LegalPages(unittest.TestCase):
             self.assertIn(required, policy)
         self.assertNotIn("QA Masterclass Android app (store.qamaster)", policy)
 
+    def test_advertising_disclosure_is_conditional_and_preserves_free_learning(self):
+        policy = self.source("privacy")
+        for required in ("Google Mobile Ads (AdMob)", "User Messaging Platform",
+                         "non-personalized ads", "this does not mean",
+                         "IP addresses", "device or app identifiers",
+                         "Ad Privacy Options", "excluded from portable learning backups",
+                         "https://developers.google.com/admob/android/privacy/play-data-disclosure"):
+            self.assertIn(required, policy)
+        for page in ("privacy", "terms", "faq"):
+            self.assertIn("legacy", self.source(page))
+            self.assertIn("free", self.source(page).lower())
+        self.assertIn("no cash value", self.source("terms"))
+        self.assertIn("does not itself delete records held by Google", self.source("data-deletion"))
+
     def test_terms_cover_both_stores_and_preserve_eula(self):
         terms = self.source("terms")
         for required in (
